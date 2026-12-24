@@ -25,8 +25,8 @@ dev = [
     "respx>=0.21",
     # Linters gain rules in minor releases: an unbounded pin breaks CI with no code
     # change. Bump these deliberately (Dependabot opens the PR, CI proves it).
-    "ruff>=0.16,<0.17",
-    "mypy>=2.4,<2.5",
+    "ruff>=0.16,<0.18",
+    "mypy>=2.4,<2.6",
     "pip-audit>=2.7",
 ]
 
